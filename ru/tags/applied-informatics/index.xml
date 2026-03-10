@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Applied Informatics | </title>
+    <link>https://abgabdullina.github.io/ru/tags/applied-informatics/</link>
+      <atom:link href="https://abgabdullina.github.io/ru/tags/applied-informatics/index.xml" rel="self" type="application/rss+xml" />
+    <description>Applied Informatics</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Sat, 07 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://abgabdullina.github.io/media/icon_hu_fb558a5ed99f547e.png</url>
+      <title>Applied Informatics</title>
+      <link>https://abgabdullina.github.io/ru/tags/applied-informatics/</link>
+    </image>
+    
+    <item>
+      <title>Моя учебная неделя</title>
+      <link>https://abgabdullina.github.io/ru/blog/01/</link>
+      <pubDate>Sat, 07 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://abgabdullina.github.io/ru/blog/01/</guid>
+      <description>&lt;h2 id=&#34;-итоги-недели&#34;&gt;📅 Итоги недели&lt;/h2&gt;
+&lt;p&gt;Эта учебная неделя оказалась достаточно продуктивной и интересной. В университете появилось много новых тем, которые помогли лучше понять сферу информационных технологий и программирования.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;💻 На занятиях по &lt;strong&gt;программированию&lt;/strong&gt; мы продолжили изучать основы алгоритмов и структуры программ. Я стала лучше понимать логику кода и принципы решения задач.&lt;/li&gt;
+&lt;li&gt;🗄 На лекциях по &lt;strong&gt;базам данных&lt;/strong&gt; познакомилась с основами работы с SQL и узнала, как строятся и используются современные базы данных.&lt;/li&gt;
+&lt;li&gt;📊 Обсуждали применение &lt;strong&gt;информационных систем&lt;/strong&gt; в разных сферах — от бизнеса до науки. Было интересно увидеть, насколько широко используются IT-решения.&lt;/li&gt;
+&lt;li&gt;🧠 Выполняла практические задания, которые помогли закрепить изученный материал и развить навыки анализа задач.&lt;/li&gt;
+&lt;li&gt;📚 Дополнительно читала материалы по современным технологиям и программированию, чтобы лучше разобраться в изучаемых темах.&lt;/li&gt;
+&lt;li&gt;🚶‍♀️ Нашла время для отдыха и прогулок, чтобы восстановить силы после учебной нагрузки.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Каждая неделя обучения помогает мне постепенно погружаться в мир информационных технологий, получать новые знания и развивать навыки, которые пригодятся в будущей профессии.&lt;/p&gt;
+&lt;p&gt;Интересно наблюдать, как шаг за шагом становится понятнее, как создаются программы и работают современные IT-системы. 🚀&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

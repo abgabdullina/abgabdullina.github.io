@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Development | </title>
+    <link>https://abgabdullina.github.io/ru/tags/development/</link>
+      <atom:link href="https://abgabdullina.github.io/ru/tags/development/index.xml" rel="self" type="application/rss+xml" />
+    <description>Development</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Tue, 10 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://abgabdullina.github.io/media/icon_hu_fb558a5ed99f547e.png</url>
+      <title>Development</title>
+      <link>https://abgabdullina.github.io/ru/tags/development/</link>
+    </image>
+    
+    <item>
+      <title>Управление версиями в разработке</title>
+      <link>https://abgabdullina.github.io/ru/publications/01/</link>
+      <pubDate>Tue, 10 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://abgabdullina.github.io/ru/publications/01/</guid>
+      <description>&lt;h2 id=&#34;-что-такое-управление-версиями&#34;&gt;🔧 Что такое управление версиями&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Управление версиями&lt;/strong&gt; — это процесс отслеживания изменений в файлах и проектах. Такие системы позволяют сохранять историю изменений, возвращаться к предыдущим версиям и работать над одним проектом сразу нескольким разработчикам.&lt;/p&gt;
+&lt;p&gt;В разработке программного обеспечения управление версиями является важной частью рабочего процесса, так как позволяет организовать код, контролировать изменения и предотвращать потерю данных.&lt;/p&gt;
+&lt;h2 id=&#34;-зачем-это-нужно&#34;&gt;📁 Зачем это нужно&lt;/h2&gt;
+&lt;p&gt;Системы управления версиями помогают решать несколько важных задач:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;🕓 &lt;strong&gt;Хранение истории изменений&lt;/strong&gt; — можно увидеть, когда и какие изменения были внесены в проект.&lt;/li&gt;
+&lt;li&gt;↩️ &lt;strong&gt;Возврат к предыдущим версиям&lt;/strong&gt; — если в коде появилась ошибка, можно откатиться к рабочей версии.&lt;/li&gt;
+&lt;li&gt;👥 &lt;strong&gt;Командная работа&lt;/strong&gt; — несколько разработчиков могут одновременно работать над одним проектом.&lt;/li&gt;
+&lt;li&gt;🔍 &lt;strong&gt;Отслеживание изменений&lt;/strong&gt; — легко понять, кто и зачем изменил определённую часть кода.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-популярные-системы-управления-версиями&#34;&gt;💻 Популярные системы управления версиями&lt;/h2&gt;
+&lt;p&gt;Существует несколько систем управления версиями, но самой распространённой сегодня является &lt;strong&gt;Git&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Git позволяет:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;хранить историю проекта;&lt;/li&gt;
+&lt;li&gt;создавать разные ветки разработки;&lt;/li&gt;
+&lt;li&gt;объединять изменения;&lt;/li&gt;
+&lt;li&gt;работать как локально, так и через удалённые репозитории.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Для хранения проектов часто используют такие платформы, как &lt;strong&gt;GitHub&lt;/strong&gt;, &lt;strong&gt;GitLab&lt;/strong&gt; и &lt;strong&gt;Bitbucket&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;-ветвление-branching&#34;&gt;🌿 Ветвление (Branching)&lt;/h2&gt;
+&lt;p&gt;Одной из важных возможностей Git является &lt;strong&gt;ветвление&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Ветки позволяют:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;работать над новыми функциями отдельно от основной версии программы;&lt;/li&gt;
+&lt;li&gt;тестировать изменения;&lt;/li&gt;
+&lt;li&gt;безопасно объединять новые функции с основной версией проекта.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Например, обычно существует основная ветка &lt;code&gt;main&lt;/code&gt;, а новые функции разрабатываются в отдельных ветках.&lt;/p&gt;
+&lt;h2 id=&#34;-почему-это-важно-для-программиста&#34;&gt;🚀 Почему это важно для программиста&lt;/h2&gt;
+&lt;p&gt;Управление версиями является одним из базовых навыков любого разработчика. Оно помогает:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;организовать процесс разработки;&lt;/li&gt;
+&lt;li&gt;работать в команде;&lt;/li&gt;
+&lt;li&gt;сохранять стабильность проекта;&lt;/li&gt;
+&lt;li&gt;отслеживать развитие программного продукта.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Даже в небольших проектах системы управления версиями значительно упрощают работу и делают процесс разработки более понятным и безопасным.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
