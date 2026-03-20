@@ -169,6 +169,69 @@
     </item>
     
     <item>
+      <title>Язык разметки Markdown</title>
+      <link>https://abgabdullina.github.io/ru/publications/02/</link>
+      <pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://abgabdullina.github.io/ru/publications/02/</guid>
+      <description>&lt;h2 id=&#34;-что-такое-markdown&#34;&gt;📝 Что такое Markdown&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Markdown&lt;/strong&gt; — это лёгкий язык разметки, который используется для оформления текста с помощью простого и понятного синтаксиса. Его основная цель — сделать текст читаемым как в исходном виде, так и после преобразования в HTML.&lt;/p&gt;
+&lt;p&gt;Markdown широко применяется в документации, блогах, README-файлах и системах управления контентом.&lt;/p&gt;
+&lt;h2 id=&#34;-основные-возможности&#34;&gt;⚙️ Основные возможности&lt;/h2&gt;
+&lt;p&gt;Markdown позволяет быстро форматировать текст без сложных инструментов:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;✏️ Заголовки разных уровней&lt;/li&gt;
+&lt;li&gt;🔗 Ссылки и изображения&lt;/li&gt;
+&lt;li&gt;📋 Списки (нумерованные и маркированные)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Жирный текст&lt;/strong&gt; и &lt;em&gt;курсив&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;💻 Вставка кода и блоков кода&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Пример заголовка:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;# Заголовок первого уровня
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;## Заголовок второго уровня
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Пример списка:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;- Первый пункт
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;- Второй пункт
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;-преимущества-markdown&#34;&gt;💡 Преимущества Markdown&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;✔ Простота изучения&lt;/li&gt;
+&lt;li&gt;✔ Быстрая работа с текстом&lt;/li&gt;
+&lt;li&gt;✔ Универсальность (поддерживается многими платформами)&lt;/li&gt;
+&lt;li&gt;✔ Удобство для разработчиков и авторов&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Markdown не требует специальных редакторов — достаточно обычного текстового файла.&lt;/p&gt;
+&lt;h2 id=&#34;-где-используется-markdown&#34;&gt;🚀 Где используется Markdown&lt;/h2&gt;
+&lt;p&gt;Этот язык активно применяется в разных областях:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;📂 Документация проектов (например, README)&lt;/li&gt;
+&lt;li&gt;🌐 Веб-разработка&lt;/li&gt;
+&lt;li&gt;📰 Блоги и статьи&lt;/li&gt;
+&lt;li&gt;🧑‍💻 Платформы вроде GitHub и Notion&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-итог&#34;&gt;📌 Итог&lt;/h2&gt;
+&lt;p&gt;Markdown — это удобный инструмент, который помогает быстро и эффективно оформлять текст. Он сочетает в себе простоту и функциональность, что делает его популярным как среди разработчиков, так и среди студентов.&lt;/p&gt;
+&lt;p&gt;Освоив Markdown, можно значительно упростить работу с текстами и документацией, делая их более структурированными и понятными. 🚀&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Моя учебная неделя</title>
+      <link>https://abgabdullina.github.io/ru/blog/02/</link>
+      <pubDate>Sat, 14 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://abgabdullina.github.io/ru/blog/02/</guid>
+      <description>&lt;h2 id=&#34;-итоги-недели&#34;&gt;📅 Итоги недели&lt;/h2&gt;
+&lt;p&gt;Эта неделя прошла в активном учебном ритме и принесла новые знания и опыт. Постепенно становится заметно, как изучаемые дисциплины начинают складываться в целостное понимание сферы IT.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;💻 На занятиях по &lt;strong&gt;программированию&lt;/strong&gt; продолжили разбирать алгоритмы и практиковаться в написании кода. Я стала увереннее подходить к решению задач и лучше понимать структуру программ.&lt;/li&gt;
+&lt;li&gt;🗄 На парах по &lt;strong&gt;базам данных&lt;/strong&gt; углубились в работу с SQL: учились писать более сложные запросы и разбирать реальные примеры использования баз данных.&lt;/li&gt;
+&lt;li&gt;📊 На лекциях обсуждали роль &lt;strong&gt;информационных систем&lt;/strong&gt; в управлении и анализе данных. Особенно интересно было рассматривать практические кейсы.&lt;/li&gt;
+&lt;li&gt;🧠 Выполняла практические задания, которые требовали внимательности и логического мышления — это помогло лучше закрепить материал.&lt;/li&gt;
+&lt;li&gt;📚 Уделила время самостоятельному изучению дополнительных источников, чтобы расширить понимание тем, затронутых на занятиях.&lt;/li&gt;
+&lt;li&gt;🚶‍♀️ Несмотря на нагрузку&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
       <title>Управление версиями в разработке</title>
       <link>https://abgabdullina.github.io/ru/publications/01/</link>
       <pubDate>Tue, 10 Mar 2026 00:00:00 +0000</pubDate>
