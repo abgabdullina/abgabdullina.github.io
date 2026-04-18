@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Web Development | </title>
+    <link>https://abgabdullina.github.io/ru/tags/web-development/</link>
+      <atom:link href="https://abgabdullina.github.io/ru/tags/web-development/index.xml" rel="self" type="application/rss+xml" />
+    <description>Web Development</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Sat, 18 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://abgabdullina.github.io/media/icon_hu_fb558a5ed99f547e.png</url>
+      <title>Web Development</title>
+      <link>https://abgabdullina.github.io/ru/tags/web-development/</link>
+    </image>
+    
+    <item>
+      <title>Сайт научного работника на Hugo Academic</title>
+      <link>https://abgabdullina.github.io/ru/projects/hugo/</link>
+      <pubDate>Sat, 18 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>https://abgabdullina.github.io/ru/projects/hugo/</guid>
+      <description>&lt;h2 id=&#34;-сайт-научного-работника-на-hugo-academic&#34;&gt;🌐 Сайт научного работника на Hugo Academic&lt;/h2&gt;
+&lt;p&gt;Персональный сайт научного работника — это эффективный инструмент для представления своих исследований, публикаций и профессионального опыта. Одним из удобных решений для его создания является использование генератора статических сайтов Hugo с темой Academic.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;⚙️ &lt;strong&gt;Hugo&lt;/strong&gt; — это быстрый и гибкий генератор статических сайтов, который позволяет создавать современные веб-страницы без необходимости сложной серверной логики.&lt;/li&gt;
+&lt;li&gt;🎓 Тема &lt;strong&gt;Academic&lt;/strong&gt; (также известная как Wowchemy) специально разработана для учёных, преподавателей и студентов. Она включает готовые шаблоны для публикаций, проектов, резюме и блогов.&lt;/li&gt;
+&lt;li&gt;🧩 Сайт строится из модулей: можно легко добавлять разделы с научными статьями, конференциями, навыками и контактной информацией.&lt;/li&gt;
+&lt;li&gt;💻 Контент оформляется в Markdown, что упрощает процесс написания и редактирования материалов.&lt;/li&gt;
+&lt;li&gt;🚀 Hugo обеспечивает высокую скорость загрузки страниц и удобную интеграцию с GitHub Pages или другими хостингами.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;🧠 Создание такого сайта помогает структурировать научную деятельность и сделать её доступной для широкой аудитории.&lt;/p&gt;
+&lt;p&gt;📚 Регулярное обновление информации — публикаций, достижений и проектов — повышает профессиональную видимость и упрощает взаимодействие с коллегами.&lt;/p&gt;
+&lt;p&gt;В итоге сайт на Hugo Academic становится не только визитной карточкой исследователя, но и полноценной платформой для представления научных результатов.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

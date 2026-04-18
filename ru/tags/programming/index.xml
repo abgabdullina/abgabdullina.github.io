@@ -5,12 +5,32 @@
     <link>https://abgabdullina.github.io/ru/tags/programming/</link>
       <atom:link href="https://abgabdullina.github.io/ru/tags/programming/index.xml" rel="self" type="application/rss+xml" />
     <description>Programming</description>
-    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Fri, 20 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Sat, 18 Apr 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://abgabdullina.github.io/media/icon_hu_fb558a5ed99f547e.png</url>
       <title>Programming</title>
       <link>https://abgabdullina.github.io/ru/tags/programming/</link>
     </image>
+    
+    <item>
+      <title>Языки научного программирования</title>
+      <link>https://abgabdullina.github.io/ru/publications/04/</link>
+      <pubDate>Sat, 18 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>https://abgabdullina.github.io/ru/publications/04/</guid>
+      <description>&lt;h2 id=&#34;-языки-научного-программирования&#34;&gt;🔬 Языки научного программирования&lt;/h2&gt;
+&lt;p&gt;Научное программирование играет важную роль в решении сложных вычислительных задач, моделировании процессов и анализе данных. Выбор языка во многом зависит от специфики задачи, требований к производительности и удобства разработки.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;🐍 &lt;strong&gt;Python&lt;/strong&gt; — один из самых популярных языков в научной среде. Он сочетает простоту синтаксиса с мощными библиотеками для анализа данных, машинного обучения и визуализации.&lt;/li&gt;
+&lt;li&gt;📐 &lt;strong&gt;MATLAB&lt;/strong&gt; широко применяется в инженерии и математическом моделировании. Обеспечивает удобную работу с матрицами и встроенные инструменты для численных методов.&lt;/li&gt;
+&lt;li&gt;⚙️ &lt;strong&gt;C/C++&lt;/strong&gt; используются там, где важна высокая производительность. Эти языки позволяют эффективно реализовывать сложные вычислительные алгоритмы.&lt;/li&gt;
+&lt;li&gt;📊 &lt;strong&gt;R&lt;/strong&gt; ориентирован на статистику и обработку данных. Часто применяется в научных исследованиях, связанных с анализом и визуализацией информации.&lt;/li&gt;
+&lt;li&gt;🧮 &lt;strong&gt;Fortran&lt;/strong&gt; остаётся актуальным в высокопроизводительных вычислениях, особенно в физике и численном моделировании благодаря своей эффективности.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;🧠 В процессе изучения языков научного программирования важно не только освоить синтаксис, но и понимать, какие инструменты лучше подходят для решения конкретных задач.&lt;/p&gt;
+&lt;p&gt;📚 Освоение нескольких языков расширяет возможности исследователя и позволяет выбирать наиболее эффективный подход в зависимости от ситуации.&lt;/p&gt;
+&lt;p&gt;В целом, языки научного программирования — это не просто инструменты, а основа для проведения современных исследований и разработки инновационных решений.&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Язык разметки Markdown</title>
